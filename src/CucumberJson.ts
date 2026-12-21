@@ -74,12 +74,7 @@ export type CucumberJsonResult = Readonly<{
 // The unknown value is used if the original result was missing. This is the case for e.g.
 // Scenario Outline steps on Cucumber-Ruby 2.0.0
 export type CucumberJsonStatus =
-  | 'passed'
-  | 'failed'
-  | 'skipped'
-  | 'undefined'
-  | 'pending'
-  | 'unknown'
+  'passed' | 'failed' | 'skipped' | 'undefined' | 'pending' | 'unknown'
 
 export type CucumberJsonTag = Readonly<{
   name: string
